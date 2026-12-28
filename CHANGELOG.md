@@ -1,4 +1,4 @@
-Unreleased
+v2.2.0 (2026-12-29)
 
 - Add: `teleport` prop for `type="input"` / `"textarea"`. `teleport` (or
   `:teleport="true"`) renders the popup in `body`, a string renders it in any
